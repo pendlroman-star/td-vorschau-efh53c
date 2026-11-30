@@ -3,141 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Meta-Ads zum Hundequiz – Entwurf v02</title>
+<title>Meta-Ads zum Hundequiz – alle Entwürfe</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#13492a">
 <link rel="icon" href="../bilder/arche-icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Barlow:wght@600;700&family=Sour+Gummy:wght@800&display=swap" rel="stylesheet">
-<style>
-:root { --forest: #13492a; --lime: #a1c750; --lime-300: #c7de8f; --cream: #f6f9ed; --sand: #e9e8db; }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--cream); color: var(--forest);
-  font: 400 17px/1.5 "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", sans-serif; }
-a { color: inherit; }
-.breite { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
-
-header { background: var(--forest); color: var(--cream); padding: 28px 0 0; }
-header .logo { display: block; width: 190px; height: auto; }
-header h1 { font: 800 clamp(34px, 6vw, 64px)/1 "Sour Gummy", "Barlow", sans-serif; text-transform: uppercase;
-  margin: 34px 0 10px; letter-spacing: .01em; }
-header h1 span { color: var(--lime); }
-header p { margin: 0; max-width: 46em; color: var(--lime-300); }
-header nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
-header nav a { font: 700 16px/1 "Barlow", sans-serif; text-decoration: none; color: var(--forest);
-  background: var(--lime); padding: 12px 20px; border-radius: 999px; }
-header nav a:hover, header nav a:focus-visible { background: var(--cream); }
-.huegel { display: block; width: 100%; height: 56px; margin-top: 30px; }
-
-main section.block { padding: 44px 0 12px; }
-h2 { font: 800 clamp(28px, 4vw, 40px)/1.05 "Sour Gummy", "Barlow", sans-serif; text-transform: uppercase; margin: 0 0 6px; }
-.block > .breite > p { margin: 0 0 26px; max-width: 46em; }
-h3 { font: 700 20px/1.2 "Barlow", sans-serif; margin: 0 0 12px; }
-
-.raster { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap: 40px 48px; }
-.paar, .reihe { display: flex; gap: 20px; align-items: flex-start; }
-.stueck { margin: 0; min-width: 0; }
-.stueck.q { flex: 1920 1 0; }
-.stueck.h { flex: 1080 1 0; }
-.reihe.gleich .stueck { flex: 1 1 0; }
-.ad { display: block; width: 100%; height: auto; border-radius: 10px; background: var(--sand);
-  box-shadow: 0 1px 2px rgba(19, 73, 42, .18), 0 10px 28px rgba(19, 73, 42, .14); }
-a.ad { overflow: hidden; }
-a.ad img { display: block; width: 100%; height: auto; }
-a.ad:focus-visible, video.ad:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
-figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; margin-top: 10px;
-  font: 600 14px/1.3 "Barlow", sans-serif; }
-figcaption a { text-underline-offset: 3px; white-space: nowrap; }
-
-.animiert { max-width: 860px; }
-footer { margin-top: 56px; background: var(--forest); color: var(--lime-300); padding: 22px 0; font-size: 15px; }
-
-@media (max-width: 620px) {
-  body { font-size: 16px; }
-  .breite { padding: 0 18px; }
-  .paar, .reihe { flex-direction: column; gap: 26px; }
-  .stueck { flex: none !important; width: 100%; }
-  .stueck.h { width: 78%; }
-}
-</style>
+<link rel="stylesheet" href="seite.css">
 </head>
 <body>
 <header>
   <div class="breite">
-    <img class="logo" src="../bilder/logo-offwhite.svg" alt="Arche Noah – Aktiver Tierschutz Austria">
+    <div class="oben">
+      <img class="logo" src="../bilder/logo-offwhite.svg" alt="Arche Noah – Aktiver Tierschutz Austria">
+      <nav class="versionen" aria-label="Versionen"><a href="./" aria-current=page>Alle Versionen</a><a href="v01/">v01</a><a href="v02/">v02</a><a href="v03/">v03</a><a href="v04/">v04</a></nav>
+    </div>
     <h1>Meta-Ads zum <span>Hundequiz</span></h1>
-    <p>Entwurf v02, Stand 27.11.2026. Fünf Texte in zwei Formaten, dazu zwei Videos. Ein Klick auf ein Bild öffnet es in voller Größe.</p>
-    <nav aria-label="Abschnitte">
-      <a href="#animiert">Animiert</a><a href="#statisch">Statisch</a><a href="#herzfarbe">Herzfarbe</a>
-    </nav>
+    <p>Alle Entwürfe von v01 bis v04, jede Version auf einer eigenen Seite. Die neueste steht zuerst.</p>
   </div>
   <svg class="huegel" viewBox="0 0 1080 66" preserveAspectRatio="none" aria-hidden="true"><path fill="#f6f9ed" d="M0 66C170 26 380 10 590 24s340 66 490 22V66Z"/></svg>
 </header>
-<main>
-  <section class="block" id="animiert">
-    <div class="breite">
-      <h2>Animiert</h2>
-      <p>6 Sekunden, ohne Ton, läuft in Schleife. Fünf Hunde wechseln durch, der Labrador bleibt stehen, dann kommen die Herzen.</p>
-      <div class="reihe animiert"><figure class="stueck q">
-  <video class="ad q" width="1080" height="1080" controls autoplay muted loop playsinline preload="metadata" poster="statisch/ATA_LC_Ad_M-Mitte_Text2_1080x1080.png">
-    <source src="animiert/ATA_LC_Ad_M-Mitte_Text2_1080x1080.mp4" type="video/mp4">
-  </video>
-  <figcaption>Quadrat · 1080 × 1080 · Text 2<a href="animiert/ATA_LC_Ad_M-Mitte_Text2_1080x1080.mp4" download>MP4 laden</a></figcaption>
-</figure><figure class="stueck h">
-  <video class="ad h" width="1080" height="1920" controls autoplay muted loop playsinline preload="metadata" poster="statisch/ATA_LC_Ad_M-Mitte_Text2_1080x1920.png">
-    <source src="animiert/ATA_LC_Ad_M-Mitte_Text2_1080x1920.mp4" type="video/mp4">
-  </video>
-  <figcaption>Hochformat · 1080 × 1920 · Text 2<a href="animiert/ATA_LC_Ad_M-Mitte_Text2_1080x1920.mp4" download>MP4 laden</a></figcaption>
-</figure></div>
-    </div>
-  </section>
-  <section class="block" id="statisch">
-    <div class="breite">
-      <h2>Statisch</h2>
-      <p>Alle fünf Texte, je als Quadrat für den Feed und als Hochformat für Story und Reel.</p>
-      <div class="raster"><section class="text"><h3>Text 1</h3><div class="paar"><figure class="stueck q">
-  <a class="ad q" href="statisch/ATA_LC_Ad_M-Mitte_Text1_1080x1080.png" target="_blank" rel="noopener"><img src="statisch/ATA_LC_Ad_M-Mitte_Text1_1080x1080.png" width="1080" height="1080" alt="Ad Text 1, Quadrat · 1080 × 1080" loading="lazy"></a>
-  <figcaption>Quadrat · 1080 × 1080<a href="statisch/ATA_LC_Ad_M-Mitte_Text1_1080x1080.png" download>PNG laden</a></figcaption>
-</figure><figure class="stueck h">
-  <a class="ad h" href="statisch/ATA_LC_Ad_M-Mitte_Text1_1080x1920.png" target="_blank" rel="noopener"><img src="statisch/ATA_LC_Ad_M-Mitte_Text1_1080x1920.png" width="1080" height="1920" alt="Ad Text 1, Hochformat · 1080 × 1920" loading="lazy"></a>
-  <figcaption>Hochformat · 1080 × 1920<a href="statisch/ATA_LC_Ad_M-Mitte_Text1_1080x1920.png" download>PNG laden</a></figcaption>
-</figure></div></section><section class="text"><h3>Text 2</h3><div class="paar"><figure class="stueck q">
-  <a class="ad q" href="statisch/ATA_LC_Ad_M-Mitte_Text2_1080x1080.png" target="_blank" rel="noopener"><img src="statisch/ATA_LC_Ad_M-Mitte_Text2_1080x1080.png" width="1080" height="1080" alt="Ad Text 2, Quadrat · 1080 × 1080" loading="lazy"></a>
-  <figcaption>Quadrat · 1080 × 1080<a href="statisch/ATA_LC_Ad_M-Mitte_Text2_1080x1080.png" download>PNG laden</a></figcaption>
-</figure><figure class="stueck h">
-  <a class="ad h" href="statisch/ATA_LC_Ad_M-Mitte_Text2_1080x1920.png" target="_blank" rel="noopener"><img src="statisch/ATA_LC_Ad_M-Mitte_Text2_1080x1920.png" width="1080" height="1920" alt="Ad Text 2, Hochformat · 1080 × 1920" loading="lazy"></a>
-  <figcaption>Hochformat · 1080 × 1920<a href="statisch/ATA_LC_Ad_M-Mitte_Text2_1080x1920.png" download>PNG laden</a></figcaption>
-</figure></div></section><section class="text"><h3>Text 3</h3><div class="paar"><figure class="stueck q">
-  <a class="ad q" href="statisch/ATA_LC_Ad_M-Mitte_Text3_1080x1080.png" target="_blank" rel="noopener"><img src="statisch/ATA_LC_Ad_M-Mitte_Text3_1080x1080.png" width="1080" height="1080" alt="Ad Text 3, Quadrat · 1080 × 1080" loading="lazy"></a>
-  <figcaption>Quadrat · 1080 × 1080<a href="statisch/ATA_LC_Ad_M-Mitte_Text3_1080x1080.png" download>PNG laden</a></figcaption>
-</figure><figure class="stueck h">
-  <a class="ad h" href="statisch/ATA_LC_Ad_M-Mitte_Text3_1080x1920.png" target="_blank" rel="noopener"><img src="statisch/ATA_LC_Ad_M-Mitte_Text3_1080x1920.png" width="1080" height="1920" alt="Ad Text 3, Hochformat · 1080 × 1920" loading="lazy"></a>
-  <figcaption>Hochformat · 1080 × 1920<a href="statisch/ATA_LC_Ad_M-Mitte_Text3_1080x1920.png" download>PNG laden</a></figcaption>
-</figure></div></section><section class="text"><h3>Text 4</h3><div class="paar"><figure class="stueck q">
-  <a class="ad q" href="statisch/ATA_LC_Ad_M-Mitte_Text4_1080x1080.png" target="_blank" rel="noopener"><img src="statisch/ATA_LC_Ad_M-Mitte_Text4_1080x1080.png" width="1080" height="1080" alt="Ad Text 4, Quadrat · 1080 × 1080" loading="lazy"></a>
-  <figcaption>Quadrat · 1080 × 1080<a href="statisch/ATA_LC_Ad_M-Mitte_Text4_1080x1080.png" download>PNG laden</a></figcaption>
-</figure><figure class="stueck h">
-  <a class="ad h" href="statisch/ATA_LC_Ad_M-Mitte_Text4_1080x1920.png" target="_blank" rel="noopener"><img src="statisch/ATA_LC_Ad_M-Mitte_Text4_1080x1920.png" width="1080" height="1920" alt="Ad Text 4, Hochformat · 1080 × 1920" loading="lazy"></a>
-  <figcaption>Hochformat · 1080 × 1920<a href="statisch/ATA_LC_Ad_M-Mitte_Text4_1080x1920.png" download>PNG laden</a></figcaption>
-</figure></div></section><section class="text"><h3>Text 5</h3><div class="paar"><figure class="stueck q">
-  <a class="ad q" href="statisch/ATA_LC_Ad_M-Mitte_Text5_1080x1080.png" target="_blank" rel="noopener"><img src="statisch/ATA_LC_Ad_M-Mitte_Text5_1080x1080.png" width="1080" height="1080" alt="Ad Text 5, Quadrat · 1080 × 1080" loading="lazy"></a>
-  <figcaption>Quadrat · 1080 × 1080<a href="statisch/ATA_LC_Ad_M-Mitte_Text5_1080x1080.png" download>PNG laden</a></figcaption>
-</figure><figure class="stueck h">
-  <a class="ad h" href="statisch/ATA_LC_Ad_M-Mitte_Text5_1080x1920.png" target="_blank" rel="noopener"><img src="statisch/ATA_LC_Ad_M-Mitte_Text5_1080x1920.png" width="1080" height="1920" alt="Ad Text 5, Hochformat · 1080 × 1920" loading="lazy"></a>
-  <figcaption>Hochformat · 1080 × 1920<a href="statisch/ATA_LC_Ad_M-Mitte_Text5_1080x1920.png" download>PNG laden</a></figcaption>
-</figure></div></section></div>
-    </div>
-  </section>
-  <section class="block" id="herzfarbe">
-    <div class="breite">
-      <h2>Herzfarbe</h2>
-      <p>Drei Farben zur Wahl, gezeigt an Text 2.</p>
-      <div class="reihe gleich"><figure class="stueck q"><a class="ad q" href="varianten/Herz_dunkelgruen_1080x1080.png" target="_blank" rel="noopener"><img src="varianten/Herz_dunkelgruen_1080x1080.png" width="1080" height="1080" alt="Herzen in Dunkelgrün" loading="lazy"></a><figcaption>Dunkelgrün · so in allen Dateien</figcaption></figure><figure class="stueck q"><a class="ad q" href="varianten/Herz_hellgruen_1080x1080.png" target="_blank" rel="noopener"><img src="varianten/Herz_hellgruen_1080x1080.png" width="1080" height="1080" alt="Herzen in Hellgrün" loading="lazy"></a><figcaption>Hellgrün · zum Vergleich</figcaption></figure><figure class="stueck q"><a class="ad q" href="varianten/Herz_rot_1080x1080.png" target="_blank" rel="noopener"><img src="varianten/Herz_rot_1080x1080.png" width="1080" height="1080" alt="Herzen in Rot" loading="lazy"></a><figcaption>Rot · zum Vergleich</figcaption></figure></div>
-    </div>
-  </section>
-</main>
-<footer><div class="breite">Arche Noah – Aktiver Tierschutz Austria · Lead Campaign „Tierischer Doppelgänger“ · Entwurf v02, nicht zur Veröffentlichung</div></footer>
+<main><div class="breite"><div class="karten"><a class="karte" href="v04/"><img src="uebersicht-v04.jpg" alt="Übersicht v04" loading="lazy"><div><small>v04 · 30.11.2026<span class="neu">neu</span></small><b>Hund vor dem Hügel</b><p>Hochformat: Wo der Hügel keinen Knopf trägt, steht der Hund jetzt vor der dunkelgrünen Fläche.</p></div></a><a class="karte" href="v03/"><img src="uebersicht-v03.jpg" alt="Übersicht v03" loading="lazy"><div><small>v03 · 27.11.2026</small><b>Drei Farbkonzepte</b><p>Dieselbe Ad in drei Farbkonzepten: hell mit Hügel, hell ohne Hügel, ganz auf Dunkelgrün.</p></div></a><a class="karte" href="v02/"><img src="uebersicht-v02.jpg" alt="Übersicht v02" loading="lazy"><div><small>v02 · 27.11.2026</small><b>Die Mitte</b><p>Nur noch eine Richtung: alles auf einer Achse, ein großer Hund in der Mitte, Knopf auf dem dunkelgrünen Hügel.</p></div></a><a class="karte" href="v01/"><img src="uebersicht-v01.jpg" alt="Übersicht v01" loading="lazy"><div><small>v01 · 26.11.2026</small><b>Drei Richtungen</b><p>Die erste Runde: drei Richtungen (Auswahl, Glücksrad, Entweder oder), je statisch und als Video.</p></div></a></div></div></main>
+<footer><div class="breite">Arche Noah – Aktiver Tierschutz Austria · Lead Campaign „Tierischer Doppelgänger“ · Entwürfe v01 bis v04, nicht zur Veröffentlichung</div></footer>
 </body>
 </html>
